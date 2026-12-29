@@ -14,7 +14,8 @@ ALLOWED_EXTENSIONS = {
 IGNORE_FOLDERS = {
     '__pycache__', 'node_modules', '.git', 
     '.idea', '.vscode', 'venv', 'env', 
-    'bin', 'obj', 'build', 'dist'
+    'bin', 'obj', 'build', 'dist',
+    'keys', 'data_cache'  # cookies, credentials and logs: never export
 }
 
 # 3. Output filename
