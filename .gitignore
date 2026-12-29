@@ -52,3 +52,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local secrets and settings
+.env
+.env.*
+!.env.example
+**/.claude/settings.local.json
+keys/
+application_review*.txt
+full_code_review.txt
